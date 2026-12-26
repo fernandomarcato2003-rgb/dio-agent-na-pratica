@@ -74,24 +74,32 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1068" height="557" alt="image" src="https://github.com/user-attachments/assets/3e6bb673-91e1-4a34-afe1-78dd0bf7745a" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1021" height="588" alt="image" src="https://github.com/user-attachments/assets/91c7c24b-a3c5-4418-9da6-d6e1f4581eb1" />
+<img width="1008" height="741" alt="image" src="https://github.com/user-attachments/assets/ee735c96-58be-4072-9b96-a00526a771cf" />
+<img width="988" height="490" alt="image" src="https://github.com/user-attachments/assets/860f6c9a-c066-49b8-832e-9a133f02e067" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1118" height="736" alt="image" src="https://github.com/user-attachments/assets/e083c115-8732-4fe6-abd8-762cae771356" />
+<img width="1063" height="673" alt="image" src="https://github.com/user-attachments/assets/0bf5b007-ec70-4a22-b167-7e0afa24d0cd" />
+
 
 ### Planejar
+<img width="1096" height="636" alt="image" src="https://github.com/user-attachments/assets/6ed90e6c-6857-4c1c-80bf-1e0b59c1be67" />
+<img width="1058" height="692" alt="image" src="https://github.com/user-attachments/assets/291f36a1-37c6-4967-88b5-db402a16c3a0" />
+<img width="1035" height="733" alt="image" src="https://github.com/user-attachments/assets/9acfd810-74b5-4aa8-9a2e-1b78771945e3" />
+<img width="1081" height="398" alt="image" src="https://github.com/user-attachments/assets/ee1a6883-267c-43e5-aaca-efb508deebc8" />
+> Nota: o modelo que foi utilizado nesse projeto foi o Gemini Helium Alto.
 
-_Cole o print do seu plano de estudos._
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi muito interessante e legal para aprender cada vez mais.
